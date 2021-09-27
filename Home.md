@@ -9,7 +9,7 @@ Welcome to the xeus-asm wiki!
 * Run the executable file generated: `$ ./main`
 * Enter the starting address: suppose 0000
 * Enter your code: enter your assembly code.
-* `HLT` command will terminate the program.
+* To terminate the code, enter `HLT` command.
 * To clean build folder: `$ sudo rm -rf *`
 
 
