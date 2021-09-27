@@ -8,11 +8,11 @@ $ mkdir build
 ```
 * Change directory to build folder: 
 ```json
-`$ cd build`
+$ cd build
 ```
 * Configure cmake: 
 ```json
-`$ cmake ..`
+$ cmake ..
 ```
 * Build the project by: 
 ```json
