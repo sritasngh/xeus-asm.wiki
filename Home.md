@@ -10,5 +10,6 @@ Welcome to the xeus-asm wiki!
 * Enter the starting address: suppose 0000
 * Enter your code: enter your assembly code.
 * `HLT` command will terminate the program.
+* To clean build folder: `$ sudo rm -rf *`
 
 
