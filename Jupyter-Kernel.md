@@ -12,6 +12,6 @@
 
 * **language**: The name of the language of the kernel. When loading notebooks, if no matching kernelspec key (may differ across machines) is found, a kernel with a matching language will be used. This allows a notebook written on any Python or Julia kernel to be properly associated with the user’s Python or Julia kernel, even if they aren’t listed under the same name as the author’s.
 
-
+### Develop a kernel using xeus library: https://xeus.readthedocs.io/en/latest/usage.html#usage
 
 
