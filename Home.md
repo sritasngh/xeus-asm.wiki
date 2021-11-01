@@ -1,33 +1,77 @@
 Welcome to the xeus-asm wiki!
 
-### Steps to run:
+### Steps to run the project:
 * Clone this repository.
-* Make a build directory to store all the build files: 
-```bash
-$ mkdir build
+
+* Download miniconda [link](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#installing-on-linux)
+
+* create a virual env 
+``` bash
+   $ conda create -n vasm
 ```
-* Change directory to build folder: 
+* Activate virtual environment that you created
+
 ```bash
-$ cd build
+  $ conda activate vasm
 ```
-* Configure cmake: 
+* Install dependencies
+
 ```bash
-$ cmake ..
+  $ conda install -c conda-forge jupyter xeus xtl nlohmann_json cppzmq
 ```
-* Build the project by: 
+* Make a build directory to store all the build files
+ 
 ```bash
-$ make
+  $ mkdir build
 ```
-* Run the executable file generated: 
+* Change directory to build folder
+
 ```bash
-$ ./main
-```
-* Enter the starting address: suppose 0000
-* Enter your code: enter your assembly code.
-* To terminate the code, enter `HLT` command.
-* To clean build folder: 
-```bash
-$ sudo rm -rf *
+  $ cd build
 ```
 
+* Configure CMake
+
+```bash
+  $ cmake .. -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX
+```
+
+* Build the project by
+
+```bash
+  $ make
+```
+
+* Install application
+
+```bash
+  $ make install
+```
+
+* Launch Jupyter Notebook in the browser
+
+```bash
+  $ jupyter notebook
+```
+
+* Launch Jupyter Notebook in the terminal
+
+```bash
+  $ jupyter console --kernel=xasm
+```
+
+* Enter your code: enter your assembly code.
+
+* To terminate the code, enter `HLT` command.
+
+* To clean build folder
+
+```bash
+  $ sudo rm -rf *
+```
+* Remove the virtual environment you create
+
+```bash
+  $ conda env remove -n vasm
+```
 
