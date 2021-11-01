@@ -7,57 +7,57 @@ Welcome to the xeus-asm wiki!
 
 * create a virual env 
 ``` bash
-   $ conda create -n vasm
+   conda create -n vasm
 ```
 * Activate virtual environment that you created
 
 ```bash
-  $ conda activate vasm
+  conda activate vasm
 ```
 * Install dependencies
 
 ```bash
-  $ conda install -c conda-forge jupyter xeus xtl nlohmann_json cppzmq
+  conda install -c conda-forge jupyter xeus xtl nlohmann_json cppzmq
 ```
 * Make a build directory to store all the build files
  
 ```bash
-  $ mkdir build
+  mkdir build
 ```
 * Change directory to build folder
 
 ```bash
-  $ cd build
+  cd build
 ```
 
 * Configure CMake
 
 ```bash
-  $ cmake .. -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX
+  cmake .. -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX
 ```
 
 * Build the project by
 
 ```bash
-  $ make
+  make
 ```
 
 * Install application
 
 ```bash
-  $ make install
+  make install
 ```
 
 * Launch Jupyter Notebook in the browser
 
 ```bash
-  $ jupyter notebook
+  jupyter notebook
 ```
 
 * Launch Jupyter Notebook in the terminal
 
 ```bash
-  $ jupyter console --kernel=xasm
+  jupyter console --kernel=xasm
 ```
 
 * Enter your code: enter your assembly code.
@@ -67,11 +67,11 @@ Welcome to the xeus-asm wiki!
 * To clean build folder
 
 ```bash
-  $ sudo rm -rf *
+  sudo rm -rf *
 ```
 * Remove the virtual environment you create
 
 ```bash
-  $ conda env remove -n vasm
+  conda env remove -n vasm
 ```
 
